@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <form action="">
+      <div>
+        <label for="Fullname">Full name</label>
+        <input
+          type="text"
+          id="Fullname"
+          Fullname="Fullname"
+          placeholder="Full name"
+          maxlength="100"
+          min="10"
+          required
+          autofocus
+        />
+      </div>
+      <div>
+        <label for="age">Age</label>
+        <input type="number" id="age" name="age" max="100" min="0" />
+      </div>
+      <div>
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required />
+      </div>
+      <div>
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password" />
+      </div>
+      <div>
+        <label for="range">Range</label>
+        <input
+          type="range"
+          id="range"
+          name="range"
+          max="5"
+          min="1"
+          step="0.5"
+        />
+      </div>
+      <div>
+        <label for="date">Date</label>
+        <input type="date" name="date" id="date" />
+        <input type="time" name="time" id="time" />
+      </div>
+
+      <div>
+        <label for="datetim">Date time</label>
+        <input type="datetime-local" name="datetime" id="datetime" />
+      </div>
+
+      <div>
+        <label>Gender</label>
+        <input type="radio" name="gender" id="male" value="m" checked />
+        <label for="male">male</label>
+
+        <input type="radio" name="gender" id="female" value="f" />
+        <label for="female">Female</label>
+
+        <input type="radio" name="gender" id="otherr" value="o" />
+        <label for="other">Other</label>
+      </div>
+
+      <div>
+        <label>Hobbies</label>
+        <input
+          type="checkbox"
+          name="hobbies"
+          id="swimming"
+          value="swimming"
+          checked
+        />
+        <label for="swimming">Swimming</label>
+
+        <input
+          type="checkbox"
+          name="hobbies"
+          id="travelling"
+          value="travelling"
+        />
+        <label for="travelling">Travelling</label>
+
+        <input type="checkbox" name="hobbies" id="music" value="music" />
+        <label for="music">music</label>
+
+        <input type="checkbox" name="hobbies" id="drawing" value="drawing" />
+        <label for="draing">Drawing</label>
+
+        <input type="checkbox" name="hobbies" id="movies" value="movies" />
+        <label for="movies">Movies</label>
+      </div>
+      <div>
+        <label for="color">Color</label>
+        <input type="color" name="color" id="color" />
+      </div>
+
+      <div>
+        <label for="search">Search</label>
+        <input type="search" name="search" id="search" />
+      </div>
+
+      <div>
+        <label for="file">File</label>
+        <input
+          type="file"
+          name="file"
+          id="file"
+          accept=".jpg,.png,.pdf"
+          multiple
+          size="10MB"
+        />
+      </div>
+
+      <div>
+        <label for="message">Message</label>
+        <textarea
+          name="message"
+          id="message"
+          name="message"
+          cols="50"
+          rows="10"
+        ></textarea>
+      </div>
+
+      <div>
+        <label for="provence">Provence</label>
+        <select name="province" id="province">
+          <option value="koshi">koshi</option>
+          <option value="gandki">gandki</option>
+          <option value="bagmati">bagmati</option>
+          <option value="medesh">medesh</option>
+        </select>
+      </div>
+
+      <div>
+        <input type="submit" value="sumit form" title="submit form" />
+        <input type="reset" />
+      </div>
+    </form>
+  </body>
+</html>
