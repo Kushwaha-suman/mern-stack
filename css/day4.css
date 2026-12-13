@@ -1,0 +1,41 @@
+/* for list */
+ul{
+    /* list-style: square; */
+    /* list-style: circle; */
+    list-style: none;
+}
+/* pseudo class */
+
+a{
+    text-decoration: none;
+}
+a:hover{
+    color: red;
+    font-size: 20px;
+}
+
+.btn:hover{
+     color: red;
+     
+}
+.btn:active{
+    background-color: blue;
+}
+
+ul li:first-child{
+    color: rgb(246, 14, 14);
+}
+ul li:last-child{
+    color: rgb(79, 179, 13);
+}
+ul li:nth-child(5){
+    color: blue;
+}
+/* for even */
+ul li:nth-child(2n){
+    color: aquamarine;
+}
+/* for odd */
+ul li:nth-child(2n-1){
+    color: rgb(245, 22, 211);
+}

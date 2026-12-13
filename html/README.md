@@ -98,5 +98,9 @@ p {
 4. box-model
 5. display
 6. position
-
-=================
+7. list
+8. pseudo-class
+9. table
+10. unit
+11. flex
+12. icon
