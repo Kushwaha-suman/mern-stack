@@ -1,0 +1,15 @@
+.box {
+        height: 100px;
+        min-width: 100px;
+        background-color: bisque;
+        border: 1px solid black;
+      }
+.gridbox{
+    border: 1px solid;
+    padding: 1rem;
+    background: cadetblue;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+
+}
