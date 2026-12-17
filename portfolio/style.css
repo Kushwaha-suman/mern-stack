@@ -26,15 +26,44 @@ header{
   z-index: 99;
 
 }
-footer{
-    width: 100%;
-    height: 100%;
-    background: var(--accent-color);
+footer {
+  width: 100%;
+  background-color: var(--primary-color);
+  padding-block: 1rem;
+  color: var(--light);
+  font-size: 0.8rem;
+  text-align: center;
 }
-section{
-    padding: 2rem;
-    border-bottom: 1px solid;
 
+section {
+  padding-block: 5rem;
+}
+
+.section-header {
+  text-align: center;
+  max-width: 600px;
+  margin-inline: auto;
+  margin-bottom: 4rem;
+}
+
+.section-header h2 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  margin-top: 0.5rem;
+}
+
+.section-tag {
+  color: var(--primary-color);
+  background-color: #4f46e509;
+  padding: 0.5rem 1.5rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  border-radius: 20px;
+}
+
+.section-header p {
+  color: var(--text-color);
 }
 .container{
     max-width: 1200px;
@@ -177,6 +206,60 @@ section{
   gap: 3rem;
   align-items: center;
 }
+/* Stats */
+.stats{
+  background-color: var(--dark);
+}
+.stats-grid{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+}
+.stats h3{
+  font-weight: 700;
+  font-size: 2.5rem;
+  color: white;
+}
+.stats p{
+  color: var(--light);
+}
+
+/* services  */
+
+.services {
+  background-color: var(--light);
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+.services-card {
+  background-color: white;
+  padding: 2.5rem 2rem;
+  border: 1px solid #4f46e514;
+  border-radius: 20px;
+  transition: all 0.3s ease;
+}
+
+.services-card .icon {
+  padding: 0.5rem;
+  background-color: #4f46e51c;
+  color: var(--primary-color);
+  width: max-content;
+  font-size: 1.5rem;
+  border-radius: 10px;
+}
+
+.services-card:hover {
+  transform: translateY(-5px);
+}
+
+.services-card h3 {
+  margin-block: 1rem;
+}
 
 @media(min-width:768px){
     .nav-menu{
@@ -195,5 +278,11 @@ section{
 
   .hero-image img {
     object-fit: cover;
+  }
+  .stats-grid {
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+  }
+  .services-grid {
+    grid-template-columns: 1fr 1fr 1fr 1fr;
   }
 }
