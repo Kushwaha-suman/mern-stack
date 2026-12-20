@@ -1,171 +1,527 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Portfolio</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
-      rel="stylesheet"
-    />
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
-      crossorigin="anonymous"
-      referrerpolicy="no-referrer"
-    />
 
-    <link rel="stylesheet" href="style.css" />
-  </head>
-  <body>
-    <header>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <header>
+    <div class="container">
+      <div class="nav">
+        <div class="logo">
+          <a href="#">Suman</a>
+        </div>
+        <nav class="nav-menu">
+          <a href="#about">About</a>
+          <a href="#services">Services</a>
+          <a href="#projects">Projects</a>
+          <a href="#reviews">Reviews</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <button class="hire-me">Hire me</button>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section id="hero" class="hero">
       <div class="container">
-        <div class="nav">
-          <div class="logo">
-            <a href="#">Suman</a>
+        <div class="hero-grid">
+          <div class="hero-content">
+            <span class="badge">
+              <i class="fa fa-circle"></i>
+              Available for Work</span>
+            <h1>
+              Hi! I'm Suman Kushwaha, a future
+              <span>Cybersecurity Expert & AI Engineer</span>
+            </h1>
+            <p>
+              Building innovative applications, exploring AI, and securing the
+              digital world.
+            </p>
+            <div class="hero-buttons">
+              <a href="#projects" class="project-btn">View my work <i class="fa fa-arrow-right"></i></a>
+              <a href="#contact" class="contact-btn">Contact me <i class="fa fa-phone"></i>
+              </a>
+            </div>
+
+            <div class="socials">
+              Follow me:
+              <a href="#"><i class="fab fa-facebook-f"></i></a>
+              <a href="#"><i class="fab fa-linkedin-in"></i></a>
+              <a href="#"><i class="fab fa-github"></i></a>
+              <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
           </div>
-          <nav class="nav-menu">
-            <a href="#Home">Home</a>
-            <a href="#Home">Home</a>
-            <a href="#Home">Home</a>
-            <a href="#Home">Home</a>
-            <a href="#Home">Home</a>
-          </nav>
-          <button class="hire-me">Hire me</button>
+          <div class="hero-image">
+            <img src="assets/images/photo.jpeg" alt="Suman Kushwaha image" />
+          </div>
         </div>
       </div>
-    </header>
-    <main>
-      <section>
-        <div class="container">
-          <div class="hero-grid">
-            <div class="hero-content">
-              <span class="badge">
-                <i class="fa fa-circle"></i>
-                Available for Work</span
-              >
-              <h1>
-                Hi! I'm Suman Kushwaha, a future
-                <span>Cybersecurity Expert & AI Engineer</span>
-              </h1>
-              <p>
-                Building innovative applications, exploring AI, and securing the
-                digital world.
-              </p>
-              <div class="hero-buttons">
-                <a href="#projects" class="project-btn"
-                  >View my work <i class="fa fa-arrow-right"></i
-                ></a>
-                <a href="#contact" class="contact-btn"
-                  >Contact me <i class="fa fa-phone"></i>
-                </a>
-              </div>
+    </section>
+    <section id="stats" class="stats">
+      <div class="container">
+        <div class="stats-grid">
+          <div class="stat-item">
+            <h3>5+</h3>
+            <p>Projects Completed</p>
+          </div>
 
-              <div class="socials">
-                Follow me:
-                <a href="#"><i class="fab fa-facebook-f"></i></a>
-                <a href="#"><i class="fab fa-linkedin-in"></i></a>
-                <a href="#"><i class="fab fa-github"></i></a>
-                <a href="#"><i class="fab fa-youtube"></i></a>
-              </div>
-            </div>
-            <div class="hero-image">
-              <img src="assets/images/photo.jpeg" alt="Suman Kushwaha image" />
-            </div>
+          <div class="stat-item">
+            <h3>3+</h3>
+            <p>Years of Learning</p>
+          </div>
+
+          <div class="stat-item">
+            <h3>10+</h3>
+            <p>Technologies Explored</p>
+          </div>
+
+          <div class="stat-item">
+            <h3>100%</h3>
+            <p>Passion for Innovation</p>
           </div>
         </div>
-      </section>
-      <section id="stats" class="stats">
-        <div class="container">
-          <div class="stats-grid">
-            <div class="stat-item">
-              <h3>5+</h3>
-              <p>Projects Completed</p>
-            </div>
-
-            <div class="stat-item">
-              <h3>3+</h3>
-              <p>Years of Learning</p>
-            </div>
-
-            <div class="stat-item">
-              <h3>10+</h3>
-              <p>Technologies Explored</p>
-            </div>
-
-            <div class="stat-item">
-              <h3>100%</h3>
-              <p>Passion for Innovation</p>
-            </div>
+      </div>
+    </section>
+    ```html
+    <section class="about" id="about">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-image">
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085"
+              alt="Suman Kushwaha working on software development" />
           </div>
-        </div>
-      </section>
 
-      <section id="services" class="services">
-        <div class="container">
-          <div class="section-header">
-            <span class="section-tag">What I Do</span>
-            <h2>Explore My Services</h2>
+          <div class="about-content">
+            <span class="about-badge">About Me</span>
+
+            <h2>Passionate about Cybersecurity, AI & Technology!</h2>
+
             <p>
-              I enjoy building modern web applications, exploring cybersecurity,
-              and developing AI-powered solutions through technology.
+              Hi, I'm Suman Kushwaha, a Computer Science student at
+              Tribhuvan University, Nepal. I'm passionate about Cybersecurity,
+              Artificial Intelligence, and Software Development. I enjoy
+              exploring new technologies, solving technical problems, and
+              transforming creative ideas into practical digital solutions.
+            </p>
+
+            <p>
+              I have experience building web applications, automation systems,
+              and interactive projects using modern technologies. I'm continuously
+              improving my skills through hands-on projects and learning,
+              with the goal of becoming a Cybersecurity Expert and AI Engineer.
+            </p>
+
+            <ul class="skills">
+              <li>
+                <i class="fa fa-circle-check"></i>
+                HTML, CSS & JavaScript
+              </li>
+              <li>
+                <i class="fa fa-circle-check"></i>
+                MERN Stack & Laravel
+              </li>
+              <li>
+                <i class="fa fa-circle-check"></i>
+                Python & AI Integration
+              </li>
+              <li>
+                <i class="fa fa-circle-check"></i>
+                Cybersecurity & Ethical Hacking
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="services">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">What I Do</span>
+          <h2>Explore My Services</h2>
+          <p>
+            I enjoy building modern web applications, exploring cybersecurity,
+            and developing AI-powered solutions through technology.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <div class="services-card">
+            <div class="icon">
+              <i class="fa fa-globe"></i>
+            </div>
+            <h3>Web Development</h3>
+            <p>
+              Building responsive websites and web applications using modern
+              technologies like HTML, CSS, JavaScript and Laravel.
             </p>
           </div>
 
-          <div class="services-grid">
-            <div class="services-card">
-              <div class="icon">
-                <i class="fa fa-globe"></i>
-              </div>
-              <h3>Web Development</h3>
-              <p>
-                Building responsive websites and web applications using modern
-                technologies like HTML, CSS, JavaScript and Laravel.
-              </p>
+          <div class="services-card">
+            <div class="icon">
+              <i class="fa fa-shield"></i>
             </div>
+            <h3>Cybersecurity</h3>
+            <p>
+              Exploring ethical hacking, network security, vulnerability
+              assessment and security fundamentals.
+            </p>
+          </div>
 
-            <div class="services-card">
-              <div class="icon">
-                <i class="fa fa-shield"></i>
-              </div>
-              <h3>Cybersecurity</h3>
-              <p>
-                Exploring ethical hacking, network security, vulnerability
-                assessment and security fundamentals.
-              </p>
+          <div class="services-card">
+            <div class="icon">
+              <i class="fa fa-brain"></i>
             </div>
+            <h3>AI Engineering</h3>
+            <p>
+              Exploring artificial intelligence, LLM integration, prompt
+              engineering and intelligent applications.
+            </p>
+          </div>
 
-            <div class="services-card">
-              <div class="icon">
-                <i class="fa fa-brain"></i>
-              </div>
-              <h3>AI Engineering</h3>
-              <p>
-                Exploring artificial intelligence, LLM integration, prompt
-                engineering and intelligent applications.
-              </p>
+          <div class="services-card">
+            <div class="icon">
+              <i class="fa fa-gears"></i>
             </div>
+            <h3>AI Automation</h3>
+            <p>
+              Creating intelligent automated workflows using n8n, APIs and
+              AI-powered tools.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
 
-            <div class="services-card">
-              <div class="icon">
-                <i class="fa fa-gears"></i>
-              </div>
-              <h3>AI Automation</h3>
+    <section id="projects" class="projects">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Portfolio</span>
+          <h2>Featured Projects</h2>
+          <p>
+            Explore some of my projects in web development,
+            AI automation, cybersecurity, and software engineering.
+            Each project represents my learning journey and
+            passion for building practical solutions.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <div class="project-card">
+            <div class="project-image">
+              <img src="assets/anniversary.png" alt="" />
+            </div>
+            <div class="project-content">
+              <span class="category">Web App</span>
+              <h3>Anniversary website</h3>
               <p>
-                Creating intelligent automated workflows using n8n, APIs and
-                AI-powered tools.
+                A beautiful and interactive Marriage Anniversary website built using
+                HTML, CSS, and JavaScript. Features romantic animations, elegant design,
+                and personalized anniversary wishes to create a memorable digital experience.
               </p>
+              <div class="tags">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>Javascript</span>
+              </div>
+            </div>
+          </div>
+          <div class="project-card">
+            <div class="project-image">
+              <img src="assets/images/heart.png" alt="Her Heart Beats in Code" />
+            </div>
+            <div class="project-content">
+              <span class="category">Web App</span>
+              <h3>Her Heart Beats in Code</h3>
+              <p>
+                A romantic animated webpage featuring a particle
+                heart effect, smooth animations, and a personalized
+                love message. Built using HTML, CSS, and JavaScript.
+              </p>
+              <div class="tags">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>Javascript</span>
+              </div>
+            </div>
+          </div>
+          <div class="project-card">
+            <div class="project-image">
+              <img src="assets/images/web.png" alt="" />
+            </div>
+            <div class="project-content">
+              <span class="category">Web App</span>
+              <h3>Portfolio Website</h3>
+              <p>
+                Cybersecurity enthusiast and aspiring AI Engineer passionate about
+                building secure applications, exploring innovative technologies,
+                and turning ideas into real-world digital solutions.
+              </p>
+              <div class="tags">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>Javascript</span>
+              </div>
+            </div>
+          </div>
+          <div class="project-card">
+            <div class="project-image">
+              <img src="assets/images/tu.png" alt="TU Cover Page Generator" />
+            </div>
+            <div class="project-content">
+              <span class="category">Web App</span>
+              <h3>TU Cover Page Generator</h3>
+              <p>
+                A professional web application that helps Tribhuvan
+                University students generate assignment and report
+                cover pages with real-time previews, custom logo
+                uploads, and PDF downloads.
+              </p>
+              <div class="tags">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+              </div>
+            </div>
+          </div>
+          <div class="project-card">
+            <div class="project-image">
+              <img src="assets/password.png" alt="" />
+            </div>
+            <div class="project-content">
+              <span class="category">Web App</span>
+              <h3>Password Login</h3>
+              <p>
+                A hidden password-protected login interface built using HTML, CSS, and
+                JavaScript. Features a modern login design, password validation, and
+                interactive functionality, providing a private and engaging user experience.
+              </p>
+              <div class="tags">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>Javascript</span>
+              </div>
+            </div>
+          </div>
+          <div class="project-card">
+            <div class="project-image">
+              <img src="assets/images/news.png" alt="" />
+            </div>
+            <div class="project-content">
+              <span class="category">Web App</span>
+              <h3>News Poratal Website</h3>
+              <p>
+                A dynamic News Portal website developed using Laravel, featuring news
+                publishing, category management, user authentication, and an admin dashboard.
+                Designed to deliver the latest news through a responsive and user-friendly
+                interface with efficient content management.
+              </p>
+              <div class="tags">
+                <span>Laravel</span>
+                <span>MYSQL</span>
+                <span>Taildwind</span>
+              </div>
+            </div>
+          </div>
+
+    </section>
+
+    <section class="reviews" id="reviews">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Reviews</span>
+          <h2>What my clients say</h2>
+          <p>
+            Lorem ipsum dolor sit, amet consectetur adipisicing elit. Dolor
+            doloribus unde quis quia quisquam aliquid libero obcaecati quidem
+            amet doloremque.
+          </p>
+        </div>
+
+        <div class="reviews-grid">
+          <div class="review-card">
+            <div class="rating">
+              <i class="fa fa-star"></i>
+              <i class="fa fa-star"></i>
+              <i class="fa fa-star"></i>
+              <i class="fa fa-star"></i>
+              <i class="fa fa-star"></i>
+            </div>
+            <blockquote>
+              "Lorem ipsum dolor sit amet consectetur adipisicing elit.
+              Accusantium vel earum, voluptates, mollitia beatae enim
+              dignissimos voluptas deleniti iusto vero magnam quidem totam
+              minus vitae dicta consequatur corrupti quam neque?"
+            </blockquote>
+            <div class="reviewer">
+              <img src="https://images.unsplash.com/photo-1557862921-37829c790f19?q=80&w=200" alt="" />
+              <div class="info">
+                <strong>John Doe</strong>
+                <span>Managing Director</span>
+              </div>
+            </div>
+          </div>
+          <div class="review-card">
+            <div class="rating">
+              <i class="fa fa-star"></i>
+              <i class="fa fa-star"></i>
+              <i class="fa fa-star"></i>
+              <i class="fa fa-star"></i>
+              <i class="fa fa-star"></i>
+            </div>
+            <blockquote>
+              "Lorem ipsum dolor sit amet consectetur adipisicing elit.
+              Accusantium vel earum, voluptates, mollitia beatae enim
+              dignissimos voluptas deleniti iusto vero magnam quidem totam
+              minus vitae dicta consequatur corrupti quam neque?"
+            </blockquote>
+            <div class="reviewer">
+              <img src="https://images.unsplash.com/photo-1557862921-37829c790f19?q=80&w=200" alt="" />
+              <div class="info">
+                <strong>John Doe</strong>
+                <span>Managing Director</span>
+              </div>
+            </div>
+          </div>
+          <div class="review-card">
+            <div class="rating">
+              <i class="fa fa-star"></i>
+              <i class="fa fa-star"></i>
+              <i class="fa fa-star"></i>
+              <i class="fa fa-star"></i>
+              <i class="fa fa-star"></i>
+            </div>
+            <blockquote>
+              "Lorem ipsum dolor sit amet consectetur adipisicing elit.
+              Accusantium vel earum, voluptates, mollitia beatae enim
+              dignissimos voluptas deleniti iusto vero magnam quidem totam
+              minus vitae dicta consequatur corrupti quam neque?"
+            </blockquote>
+            <div class="reviewer">
+              <img src="https://images.unsplash.com/photo-1557862921-37829c790f19?q=80&w=200" alt="" />
+              <div class="info">
+                <strong>John Doe</strong>
+                <span>Managing Director</span>
+              </div>
             </div>
           </div>
         </div>
-      </section>
+      </div>
+    </section>
+    <section class="cta" id="cta">
+      <div class="container">
+        <div class="cta-box">
+          <div>
+            <h2>Have a project in mind?</h2>
+            <p>
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Cumque
+              tenetur perspiciatis rerum fuga natus sed, laborum voluptas
+              nobis deleniti possimus perferendis repudiandae quibusdam?
+            </p>
+          </div>
+          <a href="#contact">Start a project <i class="fa fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </section>
+    <section class="contact" id="contact">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Contact</span>
+          <h2>Let's work together</h2>
+          <p>
+            Lorem ipsum dolor sit, amet consectetur adipisicing elit. Dolor
+            doloribus unde quis quia quisquam aliquid libero obcaecati quidem
+            amet doloremque.
+          </p>
+        </div>
 
-      <section>Section</section>
-      <section>Section</section>
-      <section>Section</section>
-    </main>
-    <footer>Footer</footer>
-  </body>
+        <div class="contact-grid">
+          <div class="contact-info">
+            <div class="info-item">
+              <div class="icon">
+                <i class="fa fa-envelope"></i>
+              </div>
+              <div>
+                <h3>Email</h3>
+                <p>hello@example.com</p>
+              </div>
+            </div>
+            <div class="info-item">
+              <div class="icon">
+                <i class="fa fa-phone"></i>
+              </div>
+              <div>
+                <h3>Phone</h3>
+                <p>89465496816</p>
+              </div>
+            </div>
+            <div class="info-item">
+              <div class="icon">
+                <i class="fa fa-map-marker-alt"></i>
+              </div>
+              <div>
+                <h3>Address</h3>
+                <p>Simraungad, Nepal</p>
+              </div>
+            </div>
+            <div class="info-item">
+              <div class="icon">
+                <i class="fa fa-clock"></i>
+              </div>
+              <div>
+                <h3>Working Hours</h3>
+                <p>Sun - Fri, 10 AM - 5 PM</p>
+              </div>
+            </div>
+          </div>
+          <div class="contact-form">
+            <form action="#">
+              <div class="form-row">
+                <div>
+                  <label for="fullname">Full name</label>
+                  <input type="text" name="fullname" id="fullname" placeholder="John Doe" />
+                </div>
+                <div>
+                  <label for="email">Email Address</label>
+                  <input type="text" name="email" id="email" placeholder="john@example.com" />
+                </div>
+              </div>
+              <div>
+                <label for="subject">Subject</label>
+                <input type="text" name="subject" id="subject" placeholder="Inquiry" />
+              </div>
+              <div>
+                <label for="message">Message</label>
+                <textarea type="text" name="message" id="message" placeholder="Tell me about your project ..."
+                  rows="10"></textarea>
+              </div>
+              <input type="submit" value="Send Message" />
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">&copy; 2027. All rights reserved.</div>
+  </footer>
+   <a href="#" class="top">
+      <i class="fa fa-arrow-up"></i>
+    </a>
+</body>
+
 </html>
